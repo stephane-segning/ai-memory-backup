@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+*.local
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Lambda build
+backend/lambda.zip
+backend/target/
+
+# Terraform
+infra/.terraform/
+infra/terraform.tfstate*
